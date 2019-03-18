@@ -1,6 +1,0 @@
-- Fork del repository per ottenere sul proprio account GitHub una copia del repository.
-- Modifica dei file in completa sicurezza sul repository https://github.com/nomeutente/teamdigitale.governo.it: è necessario creare 3 file:
-  - un file `images/team/mario-rossi.jpg` con l'immagine
-  - un file `it/people/mario-rossi.md` con la bio in italiano
-  - un file `en/people/mario-rossi.md` con la bio in inglese
-- Creazione di una [pull request](https://help.github.com/en/articles/creating-a-pull-request-from-a-fork) per riportare il codice aggiunto dal proprio repo a [quello originale](https://github.com/teamdigitale/teamdigitale.governo.it/).
